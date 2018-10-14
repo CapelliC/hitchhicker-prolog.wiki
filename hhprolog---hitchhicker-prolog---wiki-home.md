@@ -19,4 +19,4 @@ Prolog, I feel, it's a language a bit apart from the mainstream landscape.
 Nevertheless, there are giant implementations, and I follow with great interest every advancement in SWI-Prolog, and more generally in languages like Logtalk, Picat, ....
 There are bigger and smaller Prolog systems freely available, so because I dare to implement another solver ?
 
-Just for love of elegance.
+Just for love of Prolog, my preferred language.
